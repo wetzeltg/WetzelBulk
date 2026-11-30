@@ -5,6 +5,18 @@
       "workout": "PULL",
       "createdAt": "2026-11-28T09:56:00-05:00",
       "text": "Big day: 6 lifts maxed out last time, so they all go up. Lat Pull 15, Cable Row 15, Straight-arm Pulldown 6, Face Pull 6, Incline Curl 30, Hammer 35.\nExpect 8–10 reps at the new weights. If a set would drop below the rep range, lower the weight for that set and log it."
+    },
+    {
+      "id": "2026-11-30-push-1",
+      "workout": "PUSH",
+      "createdAt": "2026-11-30T00:36:00-05:00",
+      "text": "Flat Press: 45 x 12 on all 3 sets, so go to 50 lb on every set. If a set would fall below 8, drop just that set to 45.\nSkull Crush 15/15/13, up from 15/11/10. The grip fix is working.\nInc. Press has held at 11 for 3 sessions with set 3 stuck at 10-11. Take the full 120 s rest and get set 3 to 12 before it goes up."
+    },
+    {
+      "id": "2026-11-30-legs-1",
+      "workout": "LEGS",
+      "createdAt": "2026-11-30T00:36:00-05:00",
+      "text": "Leg Press: 17 x 12 on all 4 sets three sessions running. Move to 18.\nCrunch 7 x 15 and Back Ext. 15 x 15 both maxed out: go to 8 and 16.\nRDL stays at 50 lb: 3 s lowering, 2 s pause below the knee."
     }
   ]
 }
