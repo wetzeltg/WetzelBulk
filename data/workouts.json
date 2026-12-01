@@ -1,8 +1,190 @@
 {
   "exportVersion": 1,
-  "exportedAt": "2026-11-30T05:45:46Z",
-  "totalSessions": 127,
+  "exportedAt": "2026-12-01T05:58:56Z",
+  "totalSessions": 128,
   "sessions": [
+    {
+      "sessionId": 130,
+      "dateString": "2026-12-01",
+      "dayName": "PUSH DAY",
+      "startTime": 1796120096137,
+      "endTime": 1796122736075,
+      "bodyWeight": 0,
+      "coachNoteId": "2026-12-01-push-1",
+      "sets": [
+        {
+          "logId": 1821,
+          "exerciseBlockTitle": "Incline Press (4 Sets)",
+          "exerciseLabel": "Inc. Press",
+          "setNum": 1,
+          "weightAchieved": 11,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1822,
+          "exerciseBlockTitle": "Incline Press (4 Sets)",
+          "exerciseLabel": "Inc. Press",
+          "setNum": 2,
+          "weightAchieved": 11,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1823,
+          "exerciseBlockTitle": "Incline Press (4 Sets)",
+          "exerciseLabel": "Inc. Press",
+          "setNum": 3,
+          "weightAchieved": 11,
+          "repsAchieved": 11,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1824,
+          "exerciseBlockTitle": "Incline Press (4 Sets)",
+          "exerciseLabel": "Inc. Press",
+          "setNum": 4,
+          "weightAchieved": 11,
+          "repsAchieved": 9,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1825,
+          "exerciseBlockTitle": "Flat Press (3 Sets)",
+          "exerciseLabel": "Flat Press",
+          "setNum": 1,
+          "weightAchieved": 50,
+          "repsAchieved": 10,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1826,
+          "exerciseBlockTitle": "Flat Press (3 Sets)",
+          "exerciseLabel": "Flat Press",
+          "setNum": 2,
+          "weightAchieved": 50,
+          "repsAchieved": 9,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1827,
+          "exerciseBlockTitle": "Flat Press (3 Sets)",
+          "exerciseLabel": "Flat Press",
+          "setNum": 3,
+          "weightAchieved": 50,
+          "repsAchieved": 7,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1828,
+          "exerciseBlockTitle": "Superset: DB Fly \/ Rope Pushdown",
+          "exerciseLabel": "DB Fly",
+          "setNum": 1,
+          "weightAchieved": 35,
+          "repsAchieved": 12,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1829,
+          "exerciseBlockTitle": "Superset: DB Fly \/ Rope Pushdown",
+          "exerciseLabel": "Rope Push",
+          "setNum": 1,
+          "weightAchieved": 5,
+          "repsAchieved": 15,
+          "restSeconds": 75
+        },
+        {
+          "logId": 1830,
+          "exerciseBlockTitle": "Superset: DB Fly \/ Rope Pushdown",
+          "exerciseLabel": "DB Fly",
+          "setNum": 2,
+          "weightAchieved": 35,
+          "repsAchieved": 10,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1831,
+          "exerciseBlockTitle": "Superset: DB Fly \/ Rope Pushdown",
+          "exerciseLabel": "Rope Push",
+          "setNum": 2,
+          "weightAchieved": 5,
+          "repsAchieved": 10,
+          "restSeconds": 75
+        },
+        {
+          "logId": 1832,
+          "exerciseBlockTitle": "Superset: DB Fly \/ Rope Pushdown",
+          "exerciseLabel": "DB Fly",
+          "setNum": 3,
+          "weightAchieved": 35,
+          "repsAchieved": 9,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1833,
+          "exerciseBlockTitle": "Superset: DB Fly \/ Rope Pushdown",
+          "exerciseLabel": "Rope Push",
+          "setNum": 3,
+          "weightAchieved": 5,
+          "repsAchieved": 9,
+          "restSeconds": 75
+        },
+        {
+          "logId": 1834,
+          "exerciseBlockTitle": "Superset: Lateral Raise \/ Skull Crusher",
+          "exerciseLabel": "Lat. Raise",
+          "setNum": 1,
+          "weightAchieved": 20,
+          "repsAchieved": 20,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1835,
+          "exerciseBlockTitle": "Superset: Lateral Raise \/ Skull Crusher",
+          "exerciseLabel": "Skull Crush",
+          "setNum": 1,
+          "weightAchieved": 25,
+          "repsAchieved": 15,
+          "restSeconds": 75
+        },
+        {
+          "logId": 1836,
+          "exerciseBlockTitle": "Superset: Lateral Raise \/ Skull Crusher",
+          "exerciseLabel": "Lat. Raise",
+          "setNum": 2,
+          "weightAchieved": 20,
+          "repsAchieved": 20,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1837,
+          "exerciseBlockTitle": "Superset: Lateral Raise \/ Skull Crusher",
+          "exerciseLabel": "Skull Crush",
+          "setNum": 2,
+          "weightAchieved": 25,
+          "repsAchieved": 15,
+          "restSeconds": 75
+        },
+        {
+          "logId": 1838,
+          "exerciseBlockTitle": "Superset: Lateral Raise \/ Skull Crusher",
+          "exerciseLabel": "Lat. Raise",
+          "setNum": 3,
+          "weightAchieved": 20,
+          "repsAchieved": 20,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1839,
+          "exerciseBlockTitle": "Superset: Lateral Raise \/ Skull Crusher",
+          "exerciseLabel": "Skull Crush",
+          "setNum": 3,
+          "weightAchieved": 25,
+          "repsAchieved": 15,
+          "restSeconds": 75
+        }
+      ]
+    },
     {
       "sessionId": 129,
       "dateString": "2026-11-30",
@@ -15948,6 +16130,10 @@
     {
       "blockTitle": "Superset: Lateral Raise \/ Skull Crusher",
       "notesText": "fly: at bottom, hands just outside  elbows, but at top, straighten arms and try to squeeze elbows together "
+    },
+    {
+      "blockTitle": "Superset: Calf Raise \/ Lateral Raise",
+      "notesText": "[from Leg Press Calf Raise (3 Sets)]\nleg press notch 8 for quads.\n\ncalf notch 11\n\n[from Superset: DB Fly \/ DB Lateral Raise]\nfly: at bottom, hands just outside  elbows, but at top, straighten arms and try to squeeze elbows together "
     }
   ]
 }
