@@ -17,6 +17,12 @@
       "workout": "LEGS",
       "createdAt": "2026-11-30T00:36:00-05:00",
       "text": "Leg Press: 17 x 12 on all 4 sets three sessions running. Move to 18.\nCrunch 7 x 15 and Back Ext. 15 x 15 both maxed out: go to 8 and 16.\nRDL stays at 50 lb: 3 s lowering, 2 s pause below the knee."
+    },
+    {
+      "id": "2026-12-01-push-1",
+      "workout": "PUSH",
+      "createdAt": "2026-12-01T05:17:00-05:00",
+      "text": "Correction: the grip fix is new today, not yet tried. Skull crushers: grip with your thumb against the plate nearest your head, keep wrists in line with forearms, and let the dumbbells tilt instead of forcing them level.\nFlat Press 50 on all sets; drop a set to 45 only if it would fall below 8."
     }
   ]
 }
