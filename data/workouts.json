@@ -1,8 +1,190 @@
 {
   "exportVersion": 1,
-  "exportedAt": "2026-12-04T05:50:58Z",
-  "totalSessions": 131,
+  "exportedAt": "2026-12-05T06:18:32Z",
+  "totalSessions": 132,
   "sessions": [
+    {
+      "sessionId": 134,
+      "dateString": "2026-12-05",
+      "dayName": "PUSH DAY",
+      "startTime": 1796466848311,
+      "endTime": 1796469512481,
+      "bodyWeight": 0,
+      "coachNoteId": "2026-12-02-push-1",
+      "sets": [
+        {
+          "logId": 1878,
+          "exerciseBlockTitle": "Incline Press (4 Sets)",
+          "exerciseLabel": "Inc. Press",
+          "setNum": 1,
+          "weightAchieved": 11,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1879,
+          "exerciseBlockTitle": "Incline Press (4 Sets)",
+          "exerciseLabel": "Inc. Press",
+          "setNum": 2,
+          "weightAchieved": 11,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1880,
+          "exerciseBlockTitle": "Incline Press (4 Sets)",
+          "exerciseLabel": "Inc. Press",
+          "setNum": 3,
+          "weightAchieved": 11,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1881,
+          "exerciseBlockTitle": "Incline Press (4 Sets)",
+          "exerciseLabel": "Inc. Press",
+          "setNum": 4,
+          "weightAchieved": 11,
+          "repsAchieved": 9,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1882,
+          "exerciseBlockTitle": "Flat Press (3 Sets)",
+          "exerciseLabel": "Flat Press",
+          "setNum": 1,
+          "weightAchieved": 50,
+          "repsAchieved": 8,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1883,
+          "exerciseBlockTitle": "Flat Press (3 Sets)",
+          "exerciseLabel": "Flat Press",
+          "setNum": 2,
+          "weightAchieved": 50,
+          "repsAchieved": 8,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1884,
+          "exerciseBlockTitle": "Flat Press (3 Sets)",
+          "exerciseLabel": "Flat Press",
+          "setNum": 3,
+          "weightAchieved": 45,
+          "repsAchieved": 9,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1885,
+          "exerciseBlockTitle": "Superset: DB Fly \/ Rope Pushdown",
+          "exerciseLabel": "DB Fly",
+          "setNum": 1,
+          "weightAchieved": 35,
+          "repsAchieved": 10,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1886,
+          "exerciseBlockTitle": "Superset: DB Fly \/ Rope Pushdown",
+          "exerciseLabel": "Rope Push",
+          "setNum": 1,
+          "weightAchieved": 5,
+          "repsAchieved": 15,
+          "restSeconds": 75
+        },
+        {
+          "logId": 1887,
+          "exerciseBlockTitle": "Superset: DB Fly \/ Rope Pushdown",
+          "exerciseLabel": "DB Fly",
+          "setNum": 2,
+          "weightAchieved": 35,
+          "repsAchieved": 11,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1888,
+          "exerciseBlockTitle": "Superset: DB Fly \/ Rope Pushdown",
+          "exerciseLabel": "Rope Push",
+          "setNum": 2,
+          "weightAchieved": 5,
+          "repsAchieved": 11,
+          "restSeconds": 75
+        },
+        {
+          "logId": 1889,
+          "exerciseBlockTitle": "Superset: DB Fly \/ Rope Pushdown",
+          "exerciseLabel": "DB Fly",
+          "setNum": 3,
+          "weightAchieved": 35,
+          "repsAchieved": 8,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1890,
+          "exerciseBlockTitle": "Superset: DB Fly \/ Rope Pushdown",
+          "exerciseLabel": "Rope Push",
+          "setNum": 3,
+          "weightAchieved": 5,
+          "repsAchieved": 11,
+          "restSeconds": 75
+        },
+        {
+          "logId": 1891,
+          "exerciseBlockTitle": "Superset: Lateral Raise \/ Skull Crusher",
+          "exerciseLabel": "Lat. Raise",
+          "setNum": 1,
+          "weightAchieved": 25,
+          "repsAchieved": 15,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1892,
+          "exerciseBlockTitle": "Superset: Lateral Raise \/ Skull Crusher",
+          "exerciseLabel": "Skull Crush",
+          "setNum": 1,
+          "weightAchieved": 30,
+          "repsAchieved": 12,
+          "restSeconds": 75
+        },
+        {
+          "logId": 1893,
+          "exerciseBlockTitle": "Superset: Lateral Raise \/ Skull Crusher",
+          "exerciseLabel": "Lat. Raise",
+          "setNum": 2,
+          "weightAchieved": 25,
+          "repsAchieved": 15,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1894,
+          "exerciseBlockTitle": "Superset: Lateral Raise \/ Skull Crusher",
+          "exerciseLabel": "Skull Crush",
+          "setNum": 2,
+          "weightAchieved": 30,
+          "repsAchieved": 12,
+          "restSeconds": 75
+        },
+        {
+          "logId": 1895,
+          "exerciseBlockTitle": "Superset: Lateral Raise \/ Skull Crusher",
+          "exerciseLabel": "Lat. Raise",
+          "setNum": 3,
+          "weightAchieved": 25,
+          "repsAchieved": 12,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1896,
+          "exerciseBlockTitle": "Superset: Lateral Raise \/ Skull Crusher",
+          "exerciseLabel": "Skull Crush",
+          "setNum": 3,
+          "weightAchieved": 30,
+          "repsAchieved": 10,
+          "restSeconds": 75
+        }
+      ]
+    },
     {
       "sessionId": 133,
       "dateString": "2026-12-04",
