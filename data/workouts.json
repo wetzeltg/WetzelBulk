@@ -1,8 +1,172 @@
 {
   "exportVersion": 1,
-  "exportedAt": "2026-12-05T06:18:32Z",
-  "totalSessions": 132,
+  "exportedAt": "2026-12-06T07:00:46Z",
+  "totalSessions": 133,
   "sessions": [
+    {
+      "sessionId": 135,
+      "dateString": "2026-12-06",
+      "dayName": "LEGS DAY",
+      "startTime": 1796555776387,
+      "endTime": 1796558446752,
+      "bodyWeight": 0,
+      "coachNoteId": "2026-12-03-legs-1",
+      "sets": [
+        {
+          "logId": 1897,
+          "exerciseBlockTitle": "Leg Press (4 Sets)",
+          "exerciseLabel": "Leg Press",
+          "setNum": 1,
+          "weightAchieved": 17,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1898,
+          "exerciseBlockTitle": "Leg Press (4 Sets)",
+          "exerciseLabel": "Leg Press",
+          "setNum": 2,
+          "weightAchieved": 17,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1899,
+          "exerciseBlockTitle": "Leg Press (4 Sets)",
+          "exerciseLabel": "Leg Press",
+          "setNum": 3,
+          "weightAchieved": 17,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1900,
+          "exerciseBlockTitle": "Leg Press (4 Sets)",
+          "exerciseLabel": "Leg Press",
+          "setNum": 4,
+          "weightAchieved": 17,
+          "repsAchieved": 9,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1901,
+          "exerciseBlockTitle": "Romanian Dead Lift (3 Sets)",
+          "exerciseLabel": "RDL",
+          "setNum": 1,
+          "weightAchieved": 50,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1902,
+          "exerciseBlockTitle": "Romanian Dead Lift (3 Sets)",
+          "exerciseLabel": "RDL",
+          "setNum": 2,
+          "weightAchieved": 50,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1903,
+          "exerciseBlockTitle": "Romanian Dead Lift (3 Sets)",
+          "exerciseLabel": "RDL",
+          "setNum": 3,
+          "weightAchieved": 50,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1904,
+          "exerciseBlockTitle": "Superset: Calf Raise \/ Lateral Raise",
+          "exerciseLabel": "Calf Raise",
+          "setNum": 1,
+          "weightAchieved": 18,
+          "repsAchieved": 20,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1905,
+          "exerciseBlockTitle": "Superset: Calf Raise \/ Lateral Raise",
+          "exerciseLabel": "Lat. Raise",
+          "setNum": 1,
+          "weightAchieved": 10,
+          "repsAchieved": 20,
+          "restSeconds": 90
+        },
+        {
+          "logId": 1906,
+          "exerciseBlockTitle": "Superset: Calf Raise \/ Lateral Raise",
+          "exerciseLabel": "Calf Raise",
+          "setNum": 2,
+          "weightAchieved": 18,
+          "repsAchieved": 17,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1907,
+          "exerciseBlockTitle": "Superset: Calf Raise \/ Lateral Raise",
+          "exerciseLabel": "Lat. Raise",
+          "setNum": 2,
+          "weightAchieved": 10,
+          "repsAchieved": 18,
+          "restSeconds": 90
+        },
+        {
+          "logId": 1908,
+          "exerciseBlockTitle": "Superset: Calf Raise \/ Lateral Raise",
+          "exerciseLabel": "Calf Raise",
+          "setNum": 3,
+          "weightAchieved": 18,
+          "repsAchieved": 17,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1909,
+          "exerciseBlockTitle": "Superset: Calf Raise \/ Lateral Raise",
+          "exerciseLabel": "Lat. Raise",
+          "setNum": 3,
+          "weightAchieved": 10,
+          "repsAchieved": 15,
+          "restSeconds": 90
+        },
+        {
+          "logId": 1910,
+          "exerciseBlockTitle": "Superset: Crunch \/ Back Extension",
+          "exerciseLabel": "Crunch",
+          "setNum": 1,
+          "weightAchieved": 7,
+          "repsAchieved": 13,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1911,
+          "exerciseBlockTitle": "Superset: Crunch \/ Back Extension",
+          "exerciseLabel": "Back Ext.",
+          "setNum": 1,
+          "weightAchieved": 16,
+          "repsAchieved": 15,
+          "restSeconds": 60
+        },
+        {
+          "logId": 1912,
+          "exerciseBlockTitle": "Superset: Crunch \/ Back Extension",
+          "exerciseLabel": "Crunch",
+          "setNum": 2,
+          "weightAchieved": 7,
+          "repsAchieved": 8,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1913,
+          "exerciseBlockTitle": "Superset: Crunch \/ Back Extension",
+          "exerciseLabel": "Back Ext.",
+          "setNum": 2,
+          "weightAchieved": 16,
+          "repsAchieved": 15,
+          "restSeconds": 60
+        }
+      ]
+    },
     {
       "sessionId": 134,
       "dateString": "2026-12-05",
@@ -16664,10 +16828,6 @@
       "notesText": "leg press notch 8 for quads.\n\ncalf notch 11"
     },
     {
-      "blockTitle": "Leg Press (4 Sets)",
-      "notesText": "leg press notch 8 for quads.\n\ncalf notch 11"
-    },
-    {
       "blockTitle": "Superset: Straight-Arm Pulldown \/ Incline DB Curl",
       "notesText": "eccentrics!"
     },
@@ -16688,8 +16848,12 @@
       "notesText": "[from Leg Press Calf Raise (3 Sets)]\nleg press notch 8 for quads.\n\ncalf notch 11\n\n[from Superset: DB Fly \/ DB Lateral Raise]\nfly: at bottom, hands just outside  elbows, but at top, straighten arms and try to squeeze elbows together "
     },
     {
+      "blockTitle": "Leg Press (4 Sets)",
+      "notesText": "leg press notch 7 for quads.\n\ncalf notch 11"
+    },
+    {
       "blockTitle": "Superset: Crunch \/ Back Extension",
-      "notesText": "ab notch 3\nback notch 1\ncrunch, keep butt in seat"
+      "notesText": "ab notch 3\nback notch 1\ncrunch, keep butt in seat, keep shoulders back. push with chest, not shoulders"
     }
   ]
 }
