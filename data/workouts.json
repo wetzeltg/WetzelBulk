@@ -1,8 +1,199 @@
 {
   "exportVersion": 1,
-  "exportedAt": "2026-12-06T07:00:46Z",
-  "totalSessions": 133,
+  "exportedAt": "2026-12-07T05:58:20Z",
+  "totalSessions": 134,
   "sessions": [
+    {
+      "sessionId": 136,
+      "dateString": "2026-12-07",
+      "dayName": "PULL DAY",
+      "startTime": 1796638576247,
+      "endTime": 1796641100330,
+      "bodyWeight": 0,
+      "coachNoteId": "2026-12-04-pull-1",
+      "sets": [
+        {
+          "logId": 1914,
+          "exerciseBlockTitle": "Lat Pulldown (4 Sets)",
+          "exerciseLabel": "Lat Pull",
+          "setNum": 1,
+          "weightAchieved": 15,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1915,
+          "exerciseBlockTitle": "Lat Pulldown (4 Sets)",
+          "exerciseLabel": "Lat Pull",
+          "setNum": 2,
+          "weightAchieved": 15,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1916,
+          "exerciseBlockTitle": "Lat Pulldown (4 Sets)",
+          "exerciseLabel": "Lat Pull",
+          "setNum": 3,
+          "weightAchieved": 15,
+          "repsAchieved": 10,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1917,
+          "exerciseBlockTitle": "Lat Pulldown (4 Sets)",
+          "exerciseLabel": "Lat Pull",
+          "setNum": 4,
+          "weightAchieved": 15,
+          "repsAchieved": 9,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1918,
+          "exerciseBlockTitle": "Seated Cable Row - V-Grip (4 Sets)",
+          "exerciseLabel": "Cable Row",
+          "setNum": 1,
+          "weightAchieved": 15,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1919,
+          "exerciseBlockTitle": "Seated Cable Row - V-Grip (4 Sets)",
+          "exerciseLabel": "Cable Row",
+          "setNum": 2,
+          "weightAchieved": 15,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1920,
+          "exerciseBlockTitle": "Seated Cable Row - V-Grip (4 Sets)",
+          "exerciseLabel": "Cable Row",
+          "setNum": 3,
+          "weightAchieved": 15,
+          "repsAchieved": 10,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1921,
+          "exerciseBlockTitle": "Seated Cable Row - V-Grip (4 Sets)",
+          "exerciseLabel": "Cable Row",
+          "setNum": 4,
+          "weightAchieved": 15,
+          "repsAchieved": 10,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1922,
+          "exerciseBlockTitle": "Superset: Straight-Arm Pulldown \/ Incline DB Curl",
+          "exerciseLabel": "Pulldown",
+          "setNum": 1,
+          "weightAchieved": 6,
+          "repsAchieved": 12,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1923,
+          "exerciseBlockTitle": "Superset: Straight-Arm Pulldown \/ Incline DB Curl",
+          "exerciseLabel": "Inc. Curl",
+          "setNum": 1,
+          "weightAchieved": 30,
+          "repsAchieved": 12,
+          "restSeconds": 75
+        },
+        {
+          "logId": 1924,
+          "exerciseBlockTitle": "Superset: Straight-Arm Pulldown \/ Incline DB Curl",
+          "exerciseLabel": "Pulldown",
+          "setNum": 2,
+          "weightAchieved": 6,
+          "repsAchieved": 12,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1925,
+          "exerciseBlockTitle": "Superset: Straight-Arm Pulldown \/ Incline DB Curl",
+          "exerciseLabel": "Inc. Curl",
+          "setNum": 2,
+          "weightAchieved": 30,
+          "repsAchieved": 10,
+          "restSeconds": 75
+        },
+        {
+          "logId": 1926,
+          "exerciseBlockTitle": "Superset: Straight-Arm Pulldown \/ Incline DB Curl",
+          "exerciseLabel": "Pulldown",
+          "setNum": 3,
+          "weightAchieved": 6,
+          "repsAchieved": 12,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1927,
+          "exerciseBlockTitle": "Superset: Straight-Arm Pulldown \/ Incline DB Curl",
+          "exerciseLabel": "Inc. Curl",
+          "setNum": 3,
+          "weightAchieved": 30,
+          "repsAchieved": 9,
+          "restSeconds": 75
+        },
+        {
+          "logId": 1928,
+          "exerciseBlockTitle": "Superset: Face Pull \/ Hammer Curl",
+          "exerciseLabel": "Face Pull",
+          "setNum": 1,
+          "weightAchieved": 6,
+          "repsAchieved": 20,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1929,
+          "exerciseBlockTitle": "Superset: Face Pull \/ Hammer Curl",
+          "exerciseLabel": "Hammer",
+          "setNum": 1,
+          "weightAchieved": 35,
+          "repsAchieved": 8,
+          "restSeconds": 75
+        },
+        {
+          "logId": 1930,
+          "exerciseBlockTitle": "Superset: Face Pull \/ Hammer Curl",
+          "exerciseLabel": "Face Pull",
+          "setNum": 2,
+          "weightAchieved": 6,
+          "repsAchieved": 20,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1931,
+          "exerciseBlockTitle": "Superset: Face Pull \/ Hammer Curl",
+          "exerciseLabel": "Hammer",
+          "setNum": 2,
+          "weightAchieved": 30,
+          "repsAchieved": 10,
+          "restSeconds": 75
+        },
+        {
+          "logId": 1932,
+          "exerciseBlockTitle": "Superset: Face Pull \/ Hammer Curl",
+          "exerciseLabel": "Face Pull",
+          "setNum": 3,
+          "weightAchieved": 6,
+          "repsAchieved": 18,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1933,
+          "exerciseBlockTitle": "Superset: Face Pull \/ Hammer Curl",
+          "exerciseLabel": "Hammer",
+          "setNum": 3,
+          "weightAchieved": 30,
+          "repsAchieved": 9,
+          "restSeconds": 75
+        }
+      ]
+    },
     {
       "sessionId": 135,
       "dateString": "2026-12-06",
