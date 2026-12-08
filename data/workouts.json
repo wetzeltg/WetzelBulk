@@ -1,8 +1,27 @@
 {
   "exportVersion": 1,
-  "exportedAt": "2026-12-07T05:58:20Z",
-  "totalSessions": 134,
+  "exportedAt": "2026-12-08T05:47:26Z",
+  "totalSessions": 135,
   "sessions": [
+    {
+      "sessionId": 137,
+      "dateString": "2026-12-08",
+      "dayName": "CARDIO DAY",
+      "startTime": 1796726844922,
+      "endTime": 1796726846807,
+      "bodyWeight": 0,
+      "sets": [
+        {
+          "logId": 1934,
+          "exerciseBlockTitle": "Treadmill Cardio",
+          "exerciseLabel": "Completed Treadmill Session",
+          "setNum": 1,
+          "weightAchieved": 0,
+          "repsAchieved": 0,
+          "restSeconds": 0
+        }
+      ]
+    },
     {
       "sessionId": 136,
       "dateString": "2026-12-07",
