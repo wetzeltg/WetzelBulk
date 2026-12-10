@@ -1,8 +1,172 @@
 {
   "exportVersion": 1,
-  "exportedAt": "2026-12-09T06:01:59Z",
-  "totalSessions": 136,
+  "exportedAt": "2026-12-10T05:56:06Z",
+  "totalSessions": 137,
   "sessions": [
+    {
+      "sessionId": 139,
+      "dateString": "2026-12-10",
+      "dayName": "LEGS DAY",
+      "startTime": 1796897670096,
+      "endTime": 1796900166465,
+      "bodyWeight": 0,
+      "coachNoteId": "2026-12-07-legs-1",
+      "sets": [
+        {
+          "logId": 1954,
+          "exerciseBlockTitle": "Leg Press (4 Sets)",
+          "exerciseLabel": "Leg Press",
+          "setNum": 1,
+          "weightAchieved": 17,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1955,
+          "exerciseBlockTitle": "Leg Press (4 Sets)",
+          "exerciseLabel": "Leg Press",
+          "setNum": 2,
+          "weightAchieved": 17,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1956,
+          "exerciseBlockTitle": "Leg Press (4 Sets)",
+          "exerciseLabel": "Leg Press",
+          "setNum": 3,
+          "weightAchieved": 17,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1957,
+          "exerciseBlockTitle": "Leg Press (4 Sets)",
+          "exerciseLabel": "Leg Press",
+          "setNum": 4,
+          "weightAchieved": 17,
+          "repsAchieved": 8,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1958,
+          "exerciseBlockTitle": "Romanian Dead Lift (3 Sets)",
+          "exerciseLabel": "RDL",
+          "setNum": 1,
+          "weightAchieved": 50,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1959,
+          "exerciseBlockTitle": "Romanian Dead Lift (3 Sets)",
+          "exerciseLabel": "RDL",
+          "setNum": 2,
+          "weightAchieved": 50,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1960,
+          "exerciseBlockTitle": "Romanian Dead Lift (3 Sets)",
+          "exerciseLabel": "RDL",
+          "setNum": 3,
+          "weightAchieved": 50,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 1961,
+          "exerciseBlockTitle": "Superset: Calf Raise \/ Lateral Raise",
+          "exerciseLabel": "Calf Raise",
+          "setNum": 1,
+          "weightAchieved": 18,
+          "repsAchieved": 20,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1962,
+          "exerciseBlockTitle": "Superset: Calf Raise \/ Lateral Raise",
+          "exerciseLabel": "Lat. Raise",
+          "setNum": 1,
+          "weightAchieved": 10,
+          "repsAchieved": 20,
+          "restSeconds": 90
+        },
+        {
+          "logId": 1963,
+          "exerciseBlockTitle": "Superset: Calf Raise \/ Lateral Raise",
+          "exerciseLabel": "Calf Raise",
+          "setNum": 2,
+          "weightAchieved": 18,
+          "repsAchieved": 20,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1964,
+          "exerciseBlockTitle": "Superset: Calf Raise \/ Lateral Raise",
+          "exerciseLabel": "Lat. Raise",
+          "setNum": 2,
+          "weightAchieved": 10,
+          "repsAchieved": 20,
+          "restSeconds": 90
+        },
+        {
+          "logId": 1965,
+          "exerciseBlockTitle": "Superset: Calf Raise \/ Lateral Raise",
+          "exerciseLabel": "Calf Raise",
+          "setNum": 3,
+          "weightAchieved": 18,
+          "repsAchieved": 20,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1966,
+          "exerciseBlockTitle": "Superset: Calf Raise \/ Lateral Raise",
+          "exerciseLabel": "Lat. Raise",
+          "setNum": 3,
+          "weightAchieved": 10,
+          "repsAchieved": 20,
+          "restSeconds": 90
+        },
+        {
+          "logId": 1967,
+          "exerciseBlockTitle": "Superset: Crunch \/ Back Extension",
+          "exerciseLabel": "Crunch",
+          "setNum": 1,
+          "weightAchieved": 7,
+          "repsAchieved": 13,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1968,
+          "exerciseBlockTitle": "Superset: Crunch \/ Back Extension",
+          "exerciseLabel": "Back Ext.",
+          "setNum": 1,
+          "weightAchieved": 16,
+          "repsAchieved": 15,
+          "restSeconds": 60
+        },
+        {
+          "logId": 1969,
+          "exerciseBlockTitle": "Superset: Crunch \/ Back Extension",
+          "exerciseLabel": "Crunch",
+          "setNum": 2,
+          "weightAchieved": 7,
+          "repsAchieved": 10,
+          "restSeconds": 0
+        },
+        {
+          "logId": 1970,
+          "exerciseBlockTitle": "Superset: Crunch \/ Back Extension",
+          "exerciseLabel": "Back Ext.",
+          "setNum": 2,
+          "weightAchieved": 16,
+          "repsAchieved": 15,
+          "restSeconds": 60
+        }
+      ]
+    },
     {
       "sessionId": 138,
       "dateString": "2026-12-09",
