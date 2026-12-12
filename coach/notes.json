@@ -83,6 +83,12 @@
       "workout": "LEGS",
       "createdAt": "2026-12-11T00:40:00-05:00",
       "text": "Leg Press 17 at notch 7 x 12/12/12/8: hold 17 until all 4 sets hit 12. Low back flat, hips down at the bottom.\nRDL 50 x 12/12/12: 3 s down, 2 s pause below the knee, every rep.\nCalf Raise 18 x 20/20/20: go to 19. Keep the bottom pause and 2 s lowering.\nSide-lying raise 10 lb x 20/20/20: if every rep was clean (no shrug), go to 12 lb and expect fewer reps; if the shrug crept in, stay at 10. Shoulder down, away from your ear.\nCrunch 7 x 13/10: stays at 7 until 15 controlled reps with nothing behind the shoulder blade. Shoulders back and down, chest on pad, ribs to hips, no rolling forward, exhale.\nBack Ext. 16 x 15/15: stop at a straight back. If easy, add a 1-2 s pause at the top.\nBefore every set: shoulders down and back, especially the left."
+    },
+    {
+      "id": "2026-12-12-pull-1",
+      "workout": "PULL",
+      "createdAt": "2026-12-12T00:40:00-05:00",
+      "text": "Lat Pull 15 x 12/12/12/10, up from 12/12/10/9: hold 15 until all 4 sets hit 12.\nCable Row 15 x 12/12/12/12: go to 16 on all 4 sets; expect fewer reps. Elbows past the torso, blades back and down, no rocking.\nPulldown 6 x 14/13/12 and Inc. Curl 30 x 12/12/9: hold both. Pulldown moves up at 15 on all 3; curl at 12 on all 3.\nFace Pull 6 x 20/20/18 two sessions running: take set 3 to failure; 20 on all 3 moves you to 7. Hammer: hold 30 (10/9/9), shoulders level, left arm first, right never out-reps the left. Back to 35 at 30 x 12 on all three.\nBefore every set: shoulders down and back, especially the left."
     }
   ]
 }
