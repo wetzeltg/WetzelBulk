@@ -1,8 +1,145 @@
 {
   "exportVersion": 1,
-  "exportedAt": "2026-12-18T05:56:09Z",
-  "totalSessions": 145,
+  "exportedAt": "2027-01-02T07:17:05Z",
+  "totalSessions": 146,
   "sessions": [
+    {
+      "sessionId": 148,
+      "dateString": "2027-01-02",
+      "dayName": "LEGS DAY",
+      "startTime": 1798890140183,
+      "endTime": 1798892224961,
+      "bodyWeight": 0,
+      "coachNoteId": "2026-12-19-legs-1",
+      "sets": [
+        {
+          "logId": 2085,
+          "exerciseBlockTitle": "Leg Press (4 Sets)",
+          "exerciseLabel": "Leg Press",
+          "setNum": 1,
+          "weightAchieved": 18,
+          "repsAchieved": 8,
+          "restSeconds": 120
+        },
+        {
+          "logId": 2086,
+          "exerciseBlockTitle": "Romanian Dead Lift (3 Sets)",
+          "exerciseLabel": "RDL",
+          "setNum": 1,
+          "weightAchieved": 50,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 2087,
+          "exerciseBlockTitle": "Romanian Dead Lift (3 Sets)",
+          "exerciseLabel": "RDL",
+          "setNum": 2,
+          "weightAchieved": 50,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 2088,
+          "exerciseBlockTitle": "Romanian Dead Lift (3 Sets)",
+          "exerciseLabel": "RDL",
+          "setNum": 3,
+          "weightAchieved": 50,
+          "repsAchieved": 12,
+          "restSeconds": 120
+        },
+        {
+          "logId": 2089,
+          "exerciseBlockTitle": "Superset: Calf Raise \/ Lateral Raise",
+          "exerciseLabel": "Calf Raise",
+          "setNum": 1,
+          "weightAchieved": 15,
+          "repsAchieved": 20,
+          "restSeconds": 0
+        },
+        {
+          "logId": 2090,
+          "exerciseBlockTitle": "Superset: Calf Raise \/ Lateral Raise",
+          "exerciseLabel": "Lat. Raise",
+          "setNum": 1,
+          "weightAchieved": 10,
+          "repsAchieved": 20,
+          "restSeconds": 90
+        },
+        {
+          "logId": 2091,
+          "exerciseBlockTitle": "Superset: Calf Raise \/ Lateral Raise",
+          "exerciseLabel": "Calf Raise",
+          "setNum": 2,
+          "weightAchieved": 19,
+          "repsAchieved": 18,
+          "restSeconds": 0
+        },
+        {
+          "logId": 2092,
+          "exerciseBlockTitle": "Superset: Calf Raise \/ Lateral Raise",
+          "exerciseLabel": "Lat. Raise",
+          "setNum": 2,
+          "weightAchieved": 10,
+          "repsAchieved": 20,
+          "restSeconds": 90
+        },
+        {
+          "logId": 2093,
+          "exerciseBlockTitle": "Superset: Calf Raise \/ Lateral Raise",
+          "exerciseLabel": "Calf Raise",
+          "setNum": 3,
+          "weightAchieved": 19,
+          "repsAchieved": 17,
+          "restSeconds": 0
+        },
+        {
+          "logId": 2094,
+          "exerciseBlockTitle": "Superset: Calf Raise \/ Lateral Raise",
+          "exerciseLabel": "Lat. Raise",
+          "setNum": 3,
+          "weightAchieved": 10,
+          "repsAchieved": 20,
+          "restSeconds": 90
+        },
+        {
+          "logId": 2095,
+          "exerciseBlockTitle": "Superset: Crunch \/ Back Extension",
+          "exerciseLabel": "Crunch",
+          "setNum": 1,
+          "weightAchieved": 7,
+          "repsAchieved": 11,
+          "restSeconds": 0
+        },
+        {
+          "logId": 2096,
+          "exerciseBlockTitle": "Superset: Crunch \/ Back Extension",
+          "exerciseLabel": "Back Ext.",
+          "setNum": 1,
+          "weightAchieved": 16,
+          "repsAchieved": 15,
+          "restSeconds": 60
+        },
+        {
+          "logId": 2097,
+          "exerciseBlockTitle": "Superset: Crunch \/ Back Extension",
+          "exerciseLabel": "Crunch",
+          "setNum": 2,
+          "weightAchieved": 7,
+          "repsAchieved": 10,
+          "restSeconds": 0
+        },
+        {
+          "logId": 2098,
+          "exerciseBlockTitle": "Superset: Crunch \/ Back Extension",
+          "exerciseLabel": "Back Ext.",
+          "setNum": 2,
+          "weightAchieved": 16,
+          "repsAchieved": 15,
+          "restSeconds": 60
+        }
+      ]
+    },
     {
       "sessionId": 147,
       "dateString": "2026-12-18",
